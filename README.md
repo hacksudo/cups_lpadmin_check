@@ -1,8 +1,3 @@
-Here is a **fully formatted, production-ready `README.md`** for GitHub — clean, professional, and properly structured.
-
-Copy–paste directly into your GitHub repository.
-
----
 
 # 🛡️ CUPS & LPADMIN Vulnerability Checker
 
