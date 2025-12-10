@@ -35,8 +35,8 @@ It is designed for **security auditors, penetration testers, researchers, and sy
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourname/cups-lpadmin-checker.git
-cd cups-lpadmin-checker
+git clone https://github.com/yourname/cups-lpadmin-check.git
+cd cups-lpadmin-check
 ```
 
 ---
