@@ -161,9 +161,3 @@ If you like this tool, please **star the repository** ⭐ on GitHub — it motiv
 
 ---
 
-If you want, I can also generate:
-
-✅ GitHub badges
-✅ A project banner image
-✅ A full wiki page
-Just type **“add badges”** or **“add banner”**.
